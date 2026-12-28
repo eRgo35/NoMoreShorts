@@ -4,7 +4,7 @@
   "description": "Force YouTube to open shorts as normal videos",
   "type": "module",
   "private": true,
-  "license": "ISC",
+  "license": "MIT",
   "engines": {
     "node": ">=22"
   },
