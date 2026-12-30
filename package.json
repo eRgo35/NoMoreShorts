@@ -16,11 +16,16 @@
     "verify": "npm run lint && npm test && npm run build"
   },
   "devDependencies": {
-    "@eslint/js": "^9.39.5",
-    "archiver": "^7.0.1",
-    "eslint": "^9.13.0",
-    "globals": "^15.11.0",
-    "re2": "^1.21.4",
-    "vitest": "^2.1.4"
+    "@eslint/js": "^10.0.1",
+    "archiver": "^8.0.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "re2": "^1.28.0",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "readdir-glob": {
+      "minimatch": "^11.0.8"
+    }
   }
 }

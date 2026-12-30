@@ -1,6 +1,6 @@
 import { cpSync, mkdirSync, readdirSync, rmSync, statSync, createWriteStream } from "node:fs";
 import { resolve } from "node:path";
-import archiver from "archiver";
+import { ZipArchive } from "archiver";
 
 const root = resolve(import.meta.dirname, "..");
 const distRoot = resolve(root, "dist");
@@ -63,7 +63,7 @@ await (await import("node:fs/promises")).writeFile(
 function packZip(target, sourceDir) {
   return new Promise((resolvePromise, reject) => {
     const output = createWriteStream(target);
-    const archive = archiver("zip", { zlib: { level: 9 } });
+    const archive = new ZipArchive({ zlib: { level: 9 } });
     output.on("close", resolvePromise);
     archive.on("warning", (err) => {
       if (err.code === "ENOENT") console.warn(err);
