@@ -24,7 +24,7 @@ jobs:
       - run: npm run build:icons
       - run: npm run build
       - name: Attach artifacts to release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: |
             dist/NoMoreShorts-v*.xpi
